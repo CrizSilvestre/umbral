@@ -1,0 +1,21 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Hoja de arte</title><style>
+body{background:#1a1626;color:#ccc;font:11px monospace;margin:10px}
+.g{display:flex;flex-wrap:wrap;gap:6px}
+.c{display:flex;flex-direction:column;align-items:center;background:#0b0a11;padding:4px}
+.spr{width:96px;height:96px;image-rendering:pixelated;background-repeat:no-repeat;background-size:400% 100%}
+.ret{width:144px;height:144px;image-rendering:pixelated;background-size:100% 100%}
+.ic{width:48px;height:48px;image-rendering:pixelated;background-size:100% 100%}
+.bg{width:480px;height:200px;image-rendering:pixelated;background-size:100% 100%}
+</style></head><body>
+<script src="../js/util.js"></script><script src="../js/sonido.js"></script><script src="../js/pixel.js"></script><script src="../js/sprites.js"></script><script src="../js/sprites2.js"></script>
+<script>
+const st=document.createElement('style');st.textContent=IMGCSS.join('\n');document.head.appendChild(st);
+const sec=(t,html)=>document.body.insertAdjacentHTML('beforeend',`<h3>${t}</h3><div class="g">${html}</div>`);
+const keys=IMGCSS.map(s=>(s.match(/^\.([\w-]+)/)||[])[1]).filter(Boolean);
+const filtro=location.hash.slice(1);
+const ok=k=>!filtro||k.includes(filtro);
+sec('sprites',keys.filter(k=>k.startsWith('s-')&&ok(k)).map(k=>`<div class="c"><div class="spr ${k}"></div>${k}</div>`).join(''));
+sec('retratos',keys.filter(k=>k.startsWith('ret-')&&ok(k)).map(k=>`<div class="c"><div class="ret ${k}"></div>${k}</div>`).join(''));
+sec('iconos',keys.filter(k=>k.startsWith('ic-')&&ok(k)).map(k=>`<div class="c"><div class="ic ${k}"></div>${k}</div>`).join(''));
+if(!filtro||filtro==='bg')sec('fondos',Object.entries(FONDOS_ESC).map(([k,u])=>`<div class="c"><div class="bg" style="background-image:url(${u})"></div>${k}</div>`).join(''));
+</script></body></html>

@@ -1,0 +1,183 @@
+{
+ "heroe-penumbra": {
+  "src": "heroe-penumbra.jpeg",
+  "alto": 110,
+  "colores": 32,
+  "margen": 0.12
+ },
+ "heroe-brasa": {
+  "src": "heroe-brasa.jpeg",
+  "alto": 112,
+  "colores": 32,
+  "margen": 0.05
+ },
+ "heroe-bastion": {
+  "src": "heroe-bastion.jpeg",
+  "alto": 110,
+  "colores": 32,
+  "margen": 0.05
+ },
+ "heroe-lazo": {
+  "src": "heroe-lazo.jpeg",
+  "alto": 112,
+  "colores": 32,
+  "margen": 0.05
+ },
+ "sombra": {
+  "src": "sombra.jpeg",
+  "alto": 132,
+  "colores": 24,
+  "margen": 0.1
+ },
+ "rastrero": {
+  "src": "rastrero.jpeg",
+  "alto": 58,
+  "colores": 24,
+  "margen": 0.1
+ },
+ "ojo": {
+  "src": "ojo.jpeg",
+  "alto": 66,
+  "colores": 24,
+  "margen": 0.1
+ },
+ "perro": {
+  "src": "perro.jpeg",
+  "alto": 54,
+  "colores": 24,
+  "margen": 0.1
+ },
+ "heroe-ari": {
+  "src": "heroe-ari.jpeg",
+  "alto": 106,
+  "colores": 28,
+  "margen": 0.1
+ },
+ "polilla": {
+  "src": "polilla.jpeg",
+  "alto": 72,
+  "colores": 24,
+  "margen": 0.1
+ },
+ "ahogado": {
+  "src": "ahogado.jpeg",
+  "alto": 76,
+  "colores": 24,
+  "margen": 0.1
+ },
+ "heroe-penumbra-d": {
+  "src": "heroe-penumbra-d.jpeg",
+  "alto": 124,
+  "colores": 32,
+  "margen": 0.08
+ },
+ "heroe-brasa-d": {
+  "src": "heroe-brasa-d.jpeg",
+  "alto": 120,
+  "colores": 32,
+  "margen": 0.08
+ },
+ "heroe-bastion-d": {
+  "src": "heroe-bastion-d.jpeg",
+  "alto": 122,
+  "colores": 32,
+  "margen": 0.08
+ },
+ "larva": {
+  "src": "larva.jpeg",
+  "alto": 46,
+  "colores": 24,
+  "margen": 0.1
+ },
+ "devoto": {
+  "src": "devoto.jpeg",
+  "alto": 84,
+  "colores": 24,
+  "margen": 0.1
+ },
+ "cantor": {
+  "src": "cantor.jpeg",
+  "alto": 76,
+  "colores": 24,
+  "margen": 0.1
+ },
+ "heroe-lazo-d": {
+  "src": "heroe-lazo-d.jpeg",
+  "alto": 124,
+  "colores": 32,
+  "margen": 0.08
+ },
+ "ofelia": {
+  "src": "ofelia.jpeg",
+  "alto": 100,
+  "colores": 24,
+  "margen": 0.08
+ },
+ "mercader": {
+  "src": "mercader.jpeg",
+  "alto": 104,
+  "colores": 28,
+  "margen": 0.06
+ },
+ "eco-farol": {
+  "src": "eco-farol.jpeg",
+  "alto": 72,
+  "colores": 24,
+  "margen": 0.06
+ },
+ "mecha": {
+  "src": "mecha.jpeg",
+  "alto": 40,
+  "colores": 20,
+  "margen": 0.1
+ },
+ "badajo": {
+  "src": "badajo-b.jpeg",
+  "alto": 66,
+  "colores": 28,
+  "margen": 0.1,
+  "tol": 0.22
+ },
+ "tejedora": {
+  "src": "tejedora.jpeg",
+  "alto": 150,
+  "colores": 32,
+  "margen": 0.05
+ },
+ "dorian": {
+  "src": "dorian.jpeg",
+  "alto": 116,
+  "colores": 28,
+  "margen": 0.06
+ },
+ "gaviota": {
+  "src": "gaviota.jpeg",
+  "alto": 60,
+  "colores": 24,
+  "margen": 0.08
+ },
+ "eco-guardian": {
+  "src": "eco-guardian.jpeg",
+  "alto": 92,
+  "colores": 26,
+  "margen": 0.06
+ },
+ "hilandera": {
+  "src": "hilandera.jpeg",
+  "alto": 118,
+  "colores": 32,
+  "margen": 0.05
+ },
+ "abadesa": {
+  "src": "abadesa.jpeg",
+  "alto": 140,
+  "colores": 32,
+  "margen": 0.05
+ },
+ "hilo": {
+  "src": "hilo.jpeg",
+  "alto": 74,
+  "colores": 28,
+  "margen": 0.06
+ }
+}
